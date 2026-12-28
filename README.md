@@ -153,11 +153,11 @@ vpc_id             = "vpc-xxxx8371d150b61xx"
 ### Step 6 — Connect to the EC2 instance (no SSH key needed)
 
 ```powershell
-aws ssm start-session --target i-00b17517b37b7dab3 --profile muzammil-jabbar-qureshi
+aws ssm start-session --target i-yourInstanceID --profile muzammil-jabbar-qureshi
 ```
 
 ```
-Starting session with SessionId: 04b83418-9081-70e9-b7a1-929f1c29784c-xclhs98ldqtkn7jy9nrz6o8jdy
+Starting session with SessionId: 04b83418-9081-70e9-b7a1-9xxxxx9784c-xclhs98ldqtkn7jy9nrz6o8jdy
 sh-5.2$
 ```
 
@@ -263,19 +263,7 @@ Compliance Status of SOC2_AWS Framework:
 
 ---
 
-### Step 12 — Push to GitHub
-
-```powershell
-git add .
-git commit -m "soc2 baseline: 27 controls fixed, 94% pass rate"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/aws-soc2-terraform.git
-git push -u origin main
-```
-
----
-
-### Step 13 — Clean up (saves credits)
+### Step 12 — Clean up (saves credits)
 
 ```powershell
 terraform destroy

@@ -137,15 +137,15 @@ Apply complete! Resources: 25 added, 0 changed, 0 destroyed.
 
 Outputs:
 
-ec2_instance_id    = "i-00b17517b37b7dab3"
-ec2_private_ip     = "10.0.11.129"
+ec2_instance_id    = "i-yourInstanceID"
+ec2_private_ip     = "10.xx.xx.xxx"
 ec2_role_arn       = "arn:aws:iam::900813790258:role/cybersec-prod-ec2-role"
-private_subnet_ids = ["subnet-0f041c533a2e17f86", "subnet-0f7a76c1ef3869a3b"]
-public_subnet_ids  = ["subnet-05f33d46f93f30c00", "subnet-09dc11d2e91841797"]
+private_subnet_ids = ["subnet-0f041c5xxa2e17f86", "subnet-0f7a76c1xx3869a3b"]
+public_subnet_ids  = ["subnet-05f33xxxf93f30c00", "subnet-09dc11dxx91841797"]
 s3_bucket_arn      = "arn:aws:s3:::cybersec-prod-data-900813790258"
 s3_bucket_name     = "cybersec-prod-data-900813790258"
-s3_kms_key_arn     = "arn:aws:kms:ap-southeast-2:900813790258:key/629c1be7-e397-4acc-b9fc-00b39e5c58e2"
-vpc_id             = "vpc-01018371d150b61a9"
+s3_kms_key_arn     = "arn:aws:kms:ap-southeast-2:900813790258:key/629c1be7-xxx7-4acc-b9fc-00b39e5c58e2"
+vpc_id             = "vpc-xxxx8371d150b61xx"
 ```
 
 ---

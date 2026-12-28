@@ -1,0 +1,9 @@
+output "vpc_id"               { value = module.vpc.vpc_id }
+output "private_subnet_ids"   { value = module.vpc.private_subnet_ids }
+output "public_subnet_ids"    { value = module.vpc.public_subnet_ids }
+output "ec2_instance_id"      { value = module.ec2.instance_id }
+output "ec2_private_ip"       { value = module.ec2.private_ip }
+output "s3_bucket_name"       { value = module.s3.bucket_name }
+output "s3_bucket_arn"        { value = module.s3.bucket_arn }
+output "s3_kms_key_arn"       { value = module.s3.kms_key_arn }
+output "ec2_role_arn"         { value = module.iam.ec2_role_arn }
